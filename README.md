@@ -36,3 +36,9 @@ This section supplements the maintainer-authored README above. The original text
 - Finding the fastest delivery path through connected hubs
 - Comparing alternative routes when a hub is unavailable
 - Testing shortest-path behavior on a disconnected network
+
+---
+
+## Repository navigation
+
+[Alphabetical file index](FILE_INDEX.md)
